@@ -2,7 +2,7 @@ import expect from 'expect';
 import jsdomReact from './jsdomReact';
 import React, { PropTypes, Component } from 'react/addons';
 import { createStore } from 'redux';
-import { connect, Connector } from '../../src/index';
+import { connect } from '../../src/index';
 
 const { TestUtils } = React.addons;
 
@@ -46,7 +46,7 @@ describe('React', () => {
       expect(div.props.pass).toEqual('through');
       expect(div.props.foo).toEqual('bar');
       expect(() =>
-        TestUtils.findRenderedComponentWithType(container, Connector)
+        TestUtils.findRenderedComponentWithType(container, Container)
       ).toNotThrow();
     });
 
